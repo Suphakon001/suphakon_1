@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #a9ddeb;
+}
+h1 {
+    color: #0f3e78;
+}
+p {
+    color: #000;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding-left: 40px; 
+}
+
